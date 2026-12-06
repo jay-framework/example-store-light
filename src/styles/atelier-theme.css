@@ -840,7 +840,7 @@ textarea {
   color: var(--text-primary);
 }
 
-.quantity-input:focus {
+.quantity-input:focus:not(:focus-visible) {
   outline: none;
 }
 

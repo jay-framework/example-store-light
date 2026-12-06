@@ -23,6 +23,14 @@ paste its import + region, then run `jay-stack sync` to flatten the markup. See
 
 Then run `jay-stack sync` to flatten it.
 
+## gallery — Active-item engine for slideshows, thumbnail galleries, stacks, 3D carousels and lightboxes. The items are the element children of the container ref; state is exposed as ViewState and as CSS hooks (--index, --count on the container; --i, --offset, --abs-offset and data-gallery-state on each item).
+
+_No template yet (COMPONENT-NO-TEMPLATE) — this component can't be flattened until it ships a `.jay-html`._
+
+## pointer-track — Writes the pointer position as CSS variables for tilt, spotlight and cursor-following previews. Surface gets --pointer-x/--pointer-y (0..1) and --pointer-px/--pointer-py (px); the hovered item gets --item-x/--item-y (-1..1) and data-pointer-hover.
+
+_No template yet (COMPONENT-NO-TEMPLATE) — this component can't be flattened until it ships a `.jay-html`._
+
 ## cart-indicator — Cart indicator component showing item count, typically used in site header/navigation
 
 _No template yet (COMPONENT-NO-TEMPLATE) — this component can't be flattened until it ships a `.jay-html`._
