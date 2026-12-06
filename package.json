@@ -16,7 +16,9 @@
     "serve": "jay-stack-cli serve",
     "deploy": "jay-stack-cli run wix-deploy/deploy --exclude-plugins aiditor,aiditor-borders,aiditor-inputs,aiditor-layouts,aiditor-motion,aiditor-navigation,aiditor-overlays,aiditor-quill",
     "deploy:serve": "node serve.mjs",
-    "test": ":"
+    "test": ":",
+    "postinstall": "node scripts/fix-lockfile-registry.mjs",
+    "fix-lockfile": "node scripts/fix-lockfile-registry.mjs"
   },
   "dependencies": {
     "@jay-framework/aiditor-galleries": "^0.26.8",
