@@ -3,6 +3,12 @@
 <head>
   <script type="application/jay-headless" plugin="@jay-framework/wix-stores" contract="product-page"
     key="productPage">slug: ceramic-flower-vase</script>
+  <script type="application/jay-validations">
+    jay-stack:
+      allow-html-string:
+        - productPage.description # Wix Stores rich text, authored by the store owner in the Wix dashboard
+        - productPage.infoSections.plainDescription # same source; wix-stores passes it through unsanitized
+  </script>
   <script type="application/jay-headless" plugin="@jay-framework/wix-cart"
     contract="cart-indicator"></script>
   <script type="application/jay-headless"

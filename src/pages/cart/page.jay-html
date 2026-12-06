@@ -210,7 +210,7 @@
       font-weight: 600;
     }
 
-    .qty-input:focus {
+    .qty-input:focus:not(:focus-visible) {
       outline: none;
     }
 
@@ -664,9 +664,10 @@
         <div class="coupon-row">
           <div if="!cartPage.coupon.hasAppliedCoupon"
             style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;"><input
-              type="text" class="input" ref="cartPage.coupon.code" value="{cartPage.coupon.code}"
+              type="text" class="input" ref="cartPage.coupon.code" value="{cartPage.coupon.code}" aria-invalid="{cartPage.coupon.hasError}"
+              aria-describedby="coupon-error"
               placeholder="Promo code" aria-label="Promo code"><button class="btn btn-ghost btn-sm"
-              ref="cartPage.coupon.applyButton">Apply</button><span class="coupon-error-text"
+              ref="cartPage.coupon.applyButton">Apply</button><span id="coupon-error" class="coupon-error-text"
               if="cartPage.coupon.hasError">{cartPage.coupon.errorMessage}</span></div>
           <div class="coupon-applied-tag" if="cartPage.coupon.hasAppliedCoupon">✓
             {cartPage.coupon.appliedCode}<button class="coupon-remove"
