@@ -5,7 +5,7 @@
     key="productPage">slug: ceramic-flower-vase</script>
   <script type="application/jay-validations">
     jay-stack:
-      allow-html-string:
+      allow-html-content:
         - productPage.description # Wix Stores rich text, authored by the store owner in the Wix dashboard
         - productPage.infoSections.plainDescription # same source; wix-stores passes it through unsanitized
   </script>

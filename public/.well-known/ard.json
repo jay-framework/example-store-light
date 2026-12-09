@@ -1,7 +1,8 @@
 {
+  "specVersion": "1.0",
   "entries": [
     {
-      "identifier": "urn:air:atelier:catalog:products",
+      "identifier": "urn:air:atelier.example.com:catalog:products",
       "displayName": "Atelier Product Catalog",
       "type": "application/ld+json",
       "url": "https://atelier.example.com/sitemap.xml",
