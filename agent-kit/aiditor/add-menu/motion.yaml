@@ -12,7 +12,7 @@ items:
         Apply the "Fade in on scroll" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Fade in on scroll" motion effect to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: The element fades in as it scrolls into view.
       Structure: Scroll-driven: animation: fade linear both; animation-timeline: view(); animation-range: entry 0% cover 30%. Inside @supports; reduced motion → no animation.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -38,7 +38,7 @@ items:
         Apply the "Fade up on scroll" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Fade up on scroll" motion effect to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: The element rises a short distance while fading in as it enters the viewport — the most common reveal.
       Structure: Same as fade-in plus translate from ~24px (or a spacing token) below. Scroll-driven with @supports, or IntersectionObserver class toggle as fallback.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -58,7 +58,7 @@ items:
         Apply the "Scale in" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Scale in" motion effect to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: The element grows from slightly smaller (≈ 0.92–0.96) to full size while fading in — good for cards and images.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
@@ -77,7 +77,7 @@ items:
         Apply the "Staggered reveal" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Staggered reveal" motion effect to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Items in a group (cards, list rows, logos) appear one after another instead of all at once.
       Structure: Apply the fade-up reveal to each child with an increasing delay: a --i custom property per item (style="--i: 2") and animation-delay: calc(var(--i) * 80ms). For scroll-driven, offset animation-range per item instead.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -102,7 +102,7 @@ items:
         Apply the "Wipe reveal" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Wipe reveal" motion effect to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: An image or block is uncovered by a sweeping mask, like a curtain pulled sideways — editorial and portfolio feel.
       Structure: Animate clip-path: inset(0 100% 0 0) → inset(0 0 0 0) as the element enters view; optional slight scale-down of the image inside for depth.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -122,7 +122,7 @@ items:
         Apply the "Blur in" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Blur in" motion effect to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: The element comes into focus — from blurred and transparent to sharp — a soft, premium entrance for heroes and images.
       Structure: Keyframes from filter: blur(12px) and opacity 0 to blur(0) and opacity 1; keep blur modest for performance.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -142,7 +142,7 @@ items:
         Add a "Reading progress bar" scroll indicator at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Reading progress bar" scroll indicator at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A thin bar fixed at the top of the page that fills as the reader scrolls through the article.
       Structure: A fixed, full-width element (accent color, 3–4px) with transform-origin: left; animation: grow linear; animation-timeline: scroll(root) scaling X from 0 to 1. Hidden where scroll timelines are unsupported (or small component fallback).
       Accessibility: Decorative: aria-hidden="true".
@@ -170,7 +170,7 @@ items:
         Apply the "Parallax layers" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Parallax layers" motion effect to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Background and foreground layers move at different speeds while scrolling, adding depth to a hero or image band.
       Structure: Layers inside an overflow-hidden section; each layer translates on Y via a view() timeline with a different distance (background slow, foreground faster). Keep distances small (≤ 15% of height).
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -190,7 +190,7 @@ items:
         Apply the "Image zoom on scroll" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Image zoom on scroll" motion effect to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A large image slowly scales up (or down) as it passes through the viewport, inside a fixed frame.
       Structure: Frame with overflow: hidden; the img animates scale 1 → 1.15 with animation-timeline: view(); animation-range: cover.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -210,7 +210,7 @@ items:
         Apply the "Stacking cards" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Stacking cards" motion effect to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Cards pin to the top one after another as you scroll, stacking on top of each other while the ones underneath shrink slightly.
       Structure: A list where each card is position: sticky with an increasing top offset (calc(header + var(--i) * 12px)); cards underneath scale down slightly via a view() timeline. Plain list on mobile or without support.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -232,7 +232,7 @@ items:
         Apply the "Lift on hover" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Lift on hover" motion effect to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Interactive cards rise slightly and their shadow deepens on hover and keyboard focus.
       Structure: transition on transform and box-shadow; :hover and :focus-within → translateY(-4px) and the next elevation level.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -252,7 +252,7 @@ items:
         Apply the "Underline grow" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Underline grow" motion effect to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A link's underline draws in from left to right on hover/focus.
       Structure: No text-decoration; background-image: linear-gradient(currentColor, currentColor) with background-size 0% 2px → 100% 2px, background-position: 0 100%, transition on background-size.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -272,7 +272,7 @@ items:
         Apply the "Image zoom in frame" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Image zoom in frame" motion effect to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: On hover, the image inside a card scales up while its frame stays the same size.
       Structure: Image wrapper with overflow: hidden and the radius; img transition: scale .4s; card:hover img → scale(1.06).
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -292,7 +292,7 @@ items:
         Apply the "Shine sweep" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Shine sweep" motion effect to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A diagonal streak of light glides across a button or card on hover — a glossy, premium touch for primary CTAs.
       Structure: overflow: hidden on the element; a ::after with a translucent white linear-gradient, skewed, translating from -100% to 200% on hover.
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -314,7 +314,7 @@ items:
         Apply the "3D tilt card" motion effect to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "3D tilt card" motion effect to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: The card tilts toward the pointer in 3D with a moving highlight, then settles back when the pointer leaves.
       Structure: Parent with perspective; card with transform: rotateX(var(--rx)) rotateY(var(--ry)) and a radial highlight at var(--mx) var(--my). A small component sets the variables from pointermove (refs on the card), throttled with requestAnimationFrame.
       Behavior: Max tilt ≈ 8–10°; resets on pointerleave; disabled on touch and reduced motion.
@@ -335,7 +335,7 @@ items:
         Add a "Loading skeleton shimmer" loading state at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Loading skeleton shimmer" loading state at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Grey placeholder shapes with a moving shimmer shown while content loads.
       Structure: Placeholder blocks matching the final layout; a linear-gradient background (base → highlight → base) at 200% size animating background-position. Swap to real content when loaded.
       Accessibility: Container aria-busy="true" while loading; placeholders aria-hidden.
@@ -356,7 +356,7 @@ items:
         Add a "Spinner" loading indicator at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Spinner" loading indicator at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A small rotating ring for short waits — inside buttons, panels or page loads.
       Structure: A circle with a border in the muted color and one side in the accent color, rotating linearly. Sizes: inline (1em) and block.
       Accessibility: role="status" with visually hidden "Loading…" text.
@@ -379,7 +379,7 @@ items:
         Add a "Live pulse dot" status indicator at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Live pulse dot" status indicator at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A small dot with an expanding ring that pulses — "live", "online", "new" indicators.
       Structure: Dot + ::after ring animating scale 1 → 2.4 and opacity 0.6 → 0; place next to a label ("Live").
       Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -401,7 +401,7 @@ items:
         Add an "Infinite marquee" at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Infinite marquee" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A row of logos, words or images that scrolls sideways endlessly.
       Structure: Overflow-hidden track containing the item list twice; animate translateX(0 → -50%) linearly. Fade edges with mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent).
       Behavior: Pauses on hover and focus-within; static, wrapped row under reduced motion.
@@ -432,7 +432,7 @@ items:
         Add a "Count-up number" animated stat at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Count-up number" animated stat at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Big statistic numbers count up from 0 to their value when they scroll into view.
       Structure: Each number is rendered with its final value in the HTML (for SEO/no-JS); a small component with an IntersectionObserver animates the displayed value once using requestAnimationFrame and an ease-out curve, formatted with Intl.NumberFormat.
       Accessibility: Screen readers get the final value (aria-label or visually hidden text); reduced motion → show final value immediately.
@@ -453,7 +453,7 @@ items:
         Add a "Gradient blob background" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Gradient blob background" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Large, softly blurred color blobs drift slowly behind a hero or section — an ambient, modern backdrop.
       Structure: An absolutely positioned, aria-hidden layer behind the content (z-index -1, overflow hidden) with 2–4 blurred circles in brand colors, each on a slow (15–30s) alternate translate/scale loop with different durations.
       Accessibility: Keep text contrast AA over the brightest blob; static under reduced motion.
@@ -476,7 +476,7 @@ items:
         Apply the "Page view transition" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Page view transition" to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A smooth cross-fade (or slide) between pages when navigating within the site, instead of a hard cut.
       Structure: Opt in with CSS @view-transition { navigation: auto; } in the shared/global styles; customise ::view-transition-old(root) / ::view-transition-new(root) animations. Give the header a view-transition-name so it stays put.
       Accessibility: Disable custom transition animations under prefers-reduced-motion.
@@ -503,7 +503,7 @@ items:
         Apply the "Card expands to detail" shared-element transition to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Card expands to detail" shared-element transition to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Clicking a card smoothly grows it into the detail view (image and title morph into place) — app-like continuity between list and detail.
       Structure: Give the card image and title unique view-transition-name values matching the detail page/panel elements; trigger with cross-document view transitions (@view-transition) or document.startViewTransition() in a small component for in-page detail panels.
       Accessibility: Focus moves to the detail heading; reduced motion → instant swap.

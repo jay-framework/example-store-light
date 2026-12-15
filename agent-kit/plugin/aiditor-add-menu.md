@@ -2,7 +2,7 @@
 
 **Audience:** Plugin authors and AI agents integrating Jay plugins with AIditor.
 
-**Installed at:** `agent-kit/plugin/aiditor-add-menu.md` when you run `jay-stack setup aiditor`.
+**Installed at:** `agent-kit/plugin/aiditor-add-menu.md` by `jay-stack agent-kit` (shipped in the package's `agent-kit/plugin/`; refreshed on every run).
 
 **Keep this file current:** When you change Add Menu behavior, schema, surfaces, or validation, update **this guide** in the same change. This file is the **operational source of truth** for contributors.
 
@@ -129,7 +129,7 @@ flowchart LR
 ```
 
 1. **Plugin ships a template** — `agent-kit/aiditor/add-menu.template.yaml` (and optional thumbnails) inside the npm package.
-2. **`jay-stack agent-kit`** (project `yarn agent-kit`) runs each plugin's **agent-kit handler** (`agentkit` in `plugin.yaml`) — writes `<pluginName>.yaml` under `agent-kit/aiditor/add-menu/`, copies thumbnails.
+2. **`jay-stack agent-kit`** (project `yarn agent-kit`) runs each plugin's **agent-kit handler** (`agentkit` in `plugin.yaml`) — writes `<pluginName>.yaml` under `agent-kit/aiditor/add-menu/`, copies thumbnails. It **always overwrites** them: catalogs are package-owned or derived, never hand-edited (Jay `setup-guide.md`, "File Ownership — the Overwrite Rule").
 3. **`jay-stack setup <plugin>`** is for **config and credentials only** — it must **not** write add-menu catalogs.
 4. **AIditor reads** all `*.yaml` in that directory at runtime via `listAddMenuItems`.
 5. **Visibility filter** — items appear only when their `packageName` / `pluginName` matches an **installed** plugin (`package.json` or `src/plugins/<name>/`).
@@ -139,12 +139,10 @@ flowchart LR
 
 ### Plugin phases (locked)
 
-| `plugin.yaml`     | CLI                        | Responsibility                                                        |
-| ----------------- | -------------------------- | --------------------------------------------------------------------- |
-| `plugin.yaml` key | CLI                        | Responsibility                                                        |
-| ----------------- | ---                        | --------------                                                        |
-| `setup`           | `jay-stack setup <plugin>` | Config files, credential validation — **not** add-menu catalogs       |
-| `agentkit`        | `jay-stack agent-kit`      | Write `agent-kit/aiditor/add-menu/*.yaml`, thumbnails, reference data |
+| `plugin.yaml` key | CLI                        | Responsibility                                                            | Existing files     |
+| ----------------- | -------------------------- | ------------------------------------------------------------------------- | ------------------ |
+| `setup`           | `jay-stack setup <plugin>` | Config files, credential validation — **never** writes under `agent-kit/` | never overwritten  |
+| `agentkit`        | `jay-stack agent-kit`      | Write `agent-kit/aiditor/add-menu/*.yaml`, thumbnails, reference data     | always overwritten |
 
 Plugins that ship `add-menu.template.yaml` **must** declare `agentkit` pointing at an agent-kit handler. `jay-stack validate-plugin` warns when the handler is missing.
 
@@ -182,8 +180,8 @@ agentkit: generateMyAgentKit # add-menu + discovery data
 The handler runs on `jay-stack agent-kit`:
 
 1. Create `<project>/agent-kit/aiditor/add-menu/` if missing.
-2. Copy `add-menu.template.yaml` → `<project>/agent-kit/aiditor/add-menu/<pluginName>.yaml` (skip if exists unless `ctx.force`).
-3. Copy thumbnails to `agent-kit/aiditor/thumbnails/` and `public/aiditor-add-menu-thumbnails/` (idempotent).
+2. Copy `add-menu.template.yaml` → `<project>/agent-kit/aiditor/add-menu/<pluginName>.yaml` (always overwrite — it is package-owned; skipping existing files leaves projects on stale catalogs after upgrades).
+3. Copy thumbnails to `agent-kit/aiditor/thumbnails/` and `public/aiditor-add-menu-thumbnails/` (always overwrite).
 4. Optionally write `<pluginName>.generated.yaml` from live service data.
 
 Export the handler from the package entry (`lib/index.ts`).
@@ -358,7 +356,7 @@ Optional. Controls how an item **looks** in **Add Menu picker** and **+ Add dock
 | --------------- | ---------------------------------- | ------------------------------------------------------------ |
 | `image`         | `src`                              | Static `<img>`                                               |
 | `gif`           | `src`, optional `poster`           | Autoplay GIF; `poster` when `prefers-reduced-motion: reduce` |
-| `html-fragment` | **`html`** (inline yaml, required) | Live HTML/CSS demo via Jay `html-string`                     |
+| `html-fragment` | **`html`** (inline yaml, required) | Live HTML/CSS demo via Jay `html-content`                    |
 
 **Legacy `thumbnail`:** still accepted — `.gif` → `gif`; otherwise → `image`. New items should use explicit `presentation`.
 

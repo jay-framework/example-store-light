@@ -12,7 +12,7 @@ items:
         Add a "Labeled text field" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Labeled text field" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A single-line text input with its label above — the standard field.
       Structure: label above input; optional "(optional)" marker or required asterisk per the site convention.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -34,7 +34,7 @@ items:
         Add a "Field with help & error" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Field with help & error" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A field with help text below that turns into an error message (red border + icon + text) when validation fails.
       Structure: label, input, help text (aria-describedby). Error state: aria-invalid, error color border, error text replaces or follows help text.
       Behavior: Validate on blur and on submit, not on every keystroke; clear the error as soon as the value becomes valid.
@@ -56,7 +56,7 @@ items:
         Add a "Prefix / suffix field" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Prefix / suffix field" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A field with fixed text or an icon inside it — currency, unit, "https://", @handle, or a leading icon.
       Structure: A wrapper styled as the field (focus-within ring) holding the prefix, the borderless input and the suffix.
       Accessibility: Prefix/suffix that change meaning (units, currency) are part of the label or aria-describedby.
@@ -77,7 +77,7 @@ items:
         Add a "Search field" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Search field" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A search input with a magnifier icon and a clear (×) button once text is entered.
       Structure: input type="search" inside a role="search" form; leading icon; clear button shown when value is not empty.
       Accessibility: Clear button has aria-label="Clear search"; Enter submits; Esc clears.
@@ -100,7 +100,7 @@ items:
         Add a "Number stepper" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Number stepper" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A quantity control: − value + — for carts, guests, counts.
       Structure: Decrement button, input type="number" (inputmode="numeric", min/max/step), increment button, grouped.
       Behavior: Buttons disable at min/max; typing a value clamps on blur.
@@ -124,7 +124,7 @@ items:
         Add a "Floating label" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Floating label" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: The label sits inside the empty field like a placeholder and floats up to the border when the field is focused or filled.
       Structure: Wrapper with input (placeholder=" ") and label positioned over it; CSS :focus and :not(:placeholder-shown) move and shrink the label.
       Accessibility: The label is a real <label for>; keep it readable at the small size (contrast).
@@ -151,7 +151,7 @@ items:
         Add a "Password show/hide" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Password show/hide" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A password field with an eye button that reveals or hides the text.
       Structure: input type="password" with autocomplete="current-password" or "new-password"; trailing toggle button switching type between password and text. For new passwords, optional strength meter below.
       Accessibility: Toggle is a <button type="button"> with aria-pressed and a label ("Show password").
@@ -174,7 +174,7 @@ items:
         Add a "Textarea with counter" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Textarea with counter" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A multi-line field with a live character count and limit (e.g. 42 / 280) that warns near the limit.
       Structure: label, textarea (maxlength), counter text aligned right below. Counter turns warning color at ~90%.
       Behavior: Needs a small component (or page component ref) to update the count on input. Optional auto-grow height (field-sizing: content where supported).
@@ -196,7 +196,7 @@ items:
         Add a "Checkbox list" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Checkbox list" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A group of checkboxes for picking any number of options.
       Structure: fieldset with legend, each option a label wrapping (or for=) a checkbox.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -218,7 +218,7 @@ items:
         Add a "Radio group" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Radio group" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A group of radio buttons for picking exactly one option.
       Structure: fieldset + legend, radios sharing a name; one preselected when there is a sensible default.
       Accessibility: Arrow keys move between options (native behavior).
@@ -241,7 +241,7 @@ items:
         Add a "Select dropdown" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Select dropdown" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A native dropdown for choosing one option from a list.
       Structure: label + <select>; custom chevron via appearance: none and a background icon; keep native popup.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -263,7 +263,7 @@ items:
         Add a "Range slider" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Range slider" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A slider for picking a value in a range (volume, budget, size) with the current value shown.
       Structure: label + input type="range" (min/max/step) + output showing the value; style track and thumb with accent-color or ::-webkit-slider-* / ::-moz-range-*.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -285,7 +285,7 @@ items:
         Add a "Segmented control" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Segmented control" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Joined buttons where one is active — switch views, periods (Monthly / Yearly) or modes.
       Structure: A radio group styled as a pill track; the checked option gets a raised "thumb" background. Optional sliding thumb via a positioned pseudo-element.
       Accessibility: Keep radios (keyboard arrows work); or role="tablist" if it switches panels (→ ui-kit tabs).
@@ -308,7 +308,7 @@ items:
         Add a "Chip multi-select" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Chip multi-select" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Toggleable pills for picking several tags, interests or filters at a glance.
       Structure: fieldset of checkbox inputs, each label styled as a pill; checked = filled with a check mark.
       Accessibility: Real checkboxes (visually hidden) keep keyboard and screen-reader support.
@@ -329,7 +329,7 @@ items:
         Add an "Autocomplete" input at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Autocomplete" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A text field that suggests matching options as you type — cities, products, people.
       Structure: Simple: input + <datalist>. Rich (highlighting, async results): a combobox component — input role="combobox", listbox popup, aria-activedescendant.
       Behavior: Arrow keys move through suggestions, Enter picks, Esc closes; matched text is highlighted.
@@ -350,7 +350,7 @@ items:
         Add a "Star rating" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Star rating" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Pick a rating of 1–5 stars, with hover preview.
       Structure: A radio group of 5 options rendered as stars (labels), reversed order + sibling selectors or a small component for hover fill.
       Accessibility: fieldset/legend "Rating"; each radio labelled "3 stars".
@@ -373,7 +373,7 @@ items:
         Add a "Dual-handle range" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Dual-handle range" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A slider with two handles to pick a min–max range — price filters, time windows.
       Structure: Two overlaid input type="range" on one track (pointer-events only on thumbs) plus two number fields or outputs; the fill between handles shows the range.
       Behavior: Handles cannot cross; number fields and handles stay in sync (small component).
@@ -394,7 +394,7 @@ items:
         Add a "Selectable cards" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Selectable cards" input at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Large option cards (icon, title, description) where the chosen one gets an accent ring and check — plans, shipping methods, account types.
       Structure: Radio (or checkbox) inputs visually hidden inside label cards; :has(:checked) styles the selected card; check badge in the corner.
       Accessibility: Focus ring on the card when its input is focused (:has(:focus-visible)).
@@ -415,7 +415,7 @@ items:
         Add a "Color swatch picker" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Color swatch picker" input at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Round color swatches to pick a product variant or theme; the chosen one is ringed.
       Structure: Radio group; each label is a swatch circle filled with the variant color; checked gets an outer ring (outline + offset). Selected color name shown next to the legend.
       Accessibility: Each radio labelled with the color name — color alone is not a label.
@@ -438,7 +438,7 @@ items:
         Add a "Date field" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Date field" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A date input using the browser's native picker.
       Structure: label + input type="date" with min/max when relevant; for ranges, two date inputs (start/end) side by side.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -460,7 +460,7 @@ items:
         Add a "File drop zone" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "File drop zone" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A dashed area to drag files onto or click to browse, listing chosen files with size and remove buttons.
       Structure: A label wrapping a visually hidden input type="file" (accept, multiple), drop instructions and an icon; below, a list of selected files with progress/remove.
       Behavior: Highlight on dragover; handle drop with a small component (refs on the zone and input).
@@ -482,7 +482,7 @@ items:
         Add a "Verification code (OTP)" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Verification code (OTP)" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Separate boxes for a one-time code; typing moves to the next box and paste fills them all.
       Structure: Simplest robust option: one input (autocomplete="one-time-code", inputmode="numeric", maxlength=6) styled to look like 6 boxes (letter-spacing / background segments). Multi-input version needs a component for focus moving and paste.
       Accessibility: One label for the whole code ("Verification code"); do not label each box separately.
@@ -503,7 +503,7 @@ items:
         Add a "Tag input" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Tag input" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A field where typed words become removable tags on Enter or comma — keywords, emails, skills.
       Structure: Wrapper styled as the field holding tag chips (each with ×) and a borderless input; hidden input or array in ViewState holds the values.
       Behavior: Enter/comma adds, Backspace on empty input removes the last tag, duplicates are ignored. Needs a small component.
@@ -525,7 +525,7 @@ items:
         Add an "Inline newsletter signup" input at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Inline newsletter signup" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: An email field and button on one line, with a short line of reassurance below.
       Structure: form with label (visually hidden if the heading explains it), input type="email" autocomplete="email", submit button; stacks on mobile. Success message replaces the form.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -545,7 +545,7 @@ items:
         Add a "Contact form" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Contact form" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Name, email, message and send — the standard contact form.
       Structure: Name and email side by side on desktop, message textarea full width, submit button. Required fields marked; success and error states.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -565,7 +565,7 @@ items:
         Add a "Sign-in form" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Sign-in form" input at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Email and password with remember-me, forgot-password link and a sign-in button.
       Structure: Heading, email (autocomplete="username"), password (autocomplete="current-password"), row with remember checkbox + forgot link, full-width submit. Optional labeled divider and social buttons below.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -585,7 +585,7 @@ items:
         Add an "Inline edit" input at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Inline edit" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Text that turns into a field when clicked (or via an edit button), with save and cancel — profile names, titles, settings values.
       Structure: Display mode: text + edit icon button. Edit mode: input with the value, Save and Cancel buttons. Toggle with a ViewState flag in a small component.
       Behavior: Enter saves, Esc cancels, focus moves into the field on edit and back to the edit button after.
@@ -606,7 +606,7 @@ items:
         Add a "Multi-step form" input at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Multi-step form" input at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A long form split into steps with a progress indicator, Back and Next buttons, and a review step.
       Structure: Step indicator (see Navigation → Step indicator) above one fieldset per step; only the current step is shown. Back/Next below; last step shows a summary and Submit.
       Behavior: Validate the current step before moving on; keep values when going back; focus the step heading on change. Needs a component with a currentStep ViewState.
@@ -630,7 +630,7 @@ items:
         Add an "One-question-at-a-time" input at this marker location, adapted to the site's design system.
     prompt: |
       Add an "One-question-at-a-time" input at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A conversational form that shows one large question at a time with big answer options and a progress line — quizzes, onboarding, lead forms.
       Structure: Full-width panel: thin progress bar on top, step number + large question, answer field or big option buttons (with keyboard hints A/B/C), OK/Enter to continue. One question per screen, smooth slide/fade between questions.
       Behavior: Enter advances, Shift+Enter goes back; transitions respect prefers-reduced-motion. Needs a component.

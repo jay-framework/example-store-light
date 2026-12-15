@@ -12,7 +12,7 @@ items:
         Apply the "Hairline border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Hairline border" to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A thin 1px border in the design system's subtle border color — the quiet default for cards and panels.
       Behavior: Optional: border darkens slightly on hover for interactive cards.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -34,7 +34,7 @@ items:
         Apply the "Rounded card border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Rounded card border" to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A border with the design system's card radius, turning a block into a soft card.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-borders/guide.md for the full Borders rules.
@@ -55,7 +55,7 @@ items:
         Apply the "Accent left border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Accent left border" to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A thick colored bar on the starting edge of a block — callouts, notes, quotes, highlighted info.
       Structure: border-inline-start in the accent color (3–4px) with matching inline padding; square corners on that side.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -77,7 +77,7 @@ items:
         Apply the "Dashed outline" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Dashed outline" border treatment to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A dashed outline that reads as "placeholder" or "drop here" — empty states, upload areas, add-new tiles.
       Behavior: For drop zones, switch to the accent color while dragging over.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -99,7 +99,7 @@ items:
         Apply the "Double / inset border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Double / inset border" to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Two concentric lines — an inner border plus an outer outline with a gap — for frames, badges, certificates and premium cards.
       Structure: border for the inner line, outline + outline-offset (or a second box-shadow ring) for the outer one, so the layout does not change.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -121,7 +121,7 @@ items:
         Apply the "Corner brackets" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Corner brackets" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Only the four corners are drawn, like a viewfinder — a technical, framed look for images, stats or feature tiles.
       Structure: No border; four short L-shaped corners drawn with background gradients (or ::before/::after) so content size is unchanged.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -150,7 +150,7 @@ items:
         Apply the "Notched corner" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Notched corner" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A card with one or two corners cut off at 45° — angular, techy or editorial.
       Structure: clip-path: polygon() cutting the corner(s). For a visible outline, layer a slightly larger clipped background behind (wrapper with padding) since border does not follow clip-path.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -176,7 +176,7 @@ items:
         Apply the "Gradient border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Gradient border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A border stroked with a gradient of the brand colors, keeping rounded corners.
       Structure: Transparent border + two backgrounds: the surface color clipped to padding-box and the gradient clipped to border-box.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -201,7 +201,7 @@ items:
         Apply the "Glow border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Glow border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A thin accent border with a soft colored halo — neon/tech feel, focus on a featured element. Works best on dark surfaces.
       Structure: Accent border + layered box-shadow (a tight ring and a wide low-opacity blur in the same color).
       Behavior: Optional: glow intensifies on hover.
@@ -222,7 +222,7 @@ items:
         Apply the "Glass edge" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Glass edge" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A frosted translucent panel with a light 1px edge, floating over an image or colorful background.
       Structure: Semi-transparent surface, backdrop-filter: blur(), a 1px light border (white at ~30–40%) and a soft shadow. Solid fallback where backdrop-filter is unsupported.
       Accessibility: Check text contrast against the busiest part of the background.
@@ -243,7 +243,7 @@ items:
         Add a "Divider line" divider at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Divider line" divider at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A simple horizontal rule separating two groups of content.
       Accessibility: Use <hr> (semantic break) or an aria-hidden decorative element.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -265,7 +265,7 @@ items:
         Add a "Labeled divider" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Labeled divider" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A line with a short label in the middle — "or" between sign-in options, a date in a feed, a section name.
       Structure: Flex row: line, label, line (lines as ::before/::after with flex: 1).
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -287,7 +287,7 @@ items:
         Add a "Vertical divider" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Vertical divider" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Thin vertical lines between inline items — stats, toolbar groups, metadata (author | date | read time).
       Structure: Use gap + border-inline-start on items after the first, or a 1px separator element with align-self: stretch.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -309,7 +309,7 @@ items:
         Add a "Wave section divider" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Wave section divider" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A soft wave edge between two sections with different background colors.
       Structure: An inline SVG path (full width, preserveAspectRatio="none", ~40–80px tall) filled with the next section's background, placed at the boundary.
       Accessibility: SVG is decorative: aria-hidden="true".
@@ -330,7 +330,7 @@ items:
         Apply the "Slanted section edge" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Slanted section edge" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A section whose top or bottom edge runs diagonally — adds motion and direction between sections.
       Structure: clip-path: polygon(0 0, 100% 0, 100% calc(100% - 6vw), 0 100%) on the section, with extra bottom padding so content is not clipped.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -350,7 +350,7 @@ items:
         Apply the "Soft shadow" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Soft shadow" border treatment to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A low, diffuse shadow that lifts a card slightly off the page.
       Structure: Use the design system's smallest elevation/shadow token; otherwise two layers: a tight contact shadow + a wide soft one at low opacity.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -372,7 +372,7 @@ items:
         Apply the "Layered elevation" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Layered elevation" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A consistent elevation scale — flat, raised, floating — so cards, dropdowns and dialogs read at different heights.
       Structure: Define (or reuse) 3 shadow levels as CSS variables/tokens and apply the right level to the element at the marker and its hover state (e.g. raised → floating on hover).
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -392,7 +392,7 @@ items:
         Apply the "Inner shadow (pressed)" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Inner shadow (pressed)" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: An inset shadow that makes an area look recessed — wells, pressed buttons, input trays, code areas.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-borders/guide.md for the full Borders rules.
@@ -413,7 +413,7 @@ items:
         Apply the "Offset solid shadow" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Offset solid shadow" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A hard, unblurred shadow offset down-right with a solid outline — the neo-brutalist look.
       Structure: Solid 2px border in the text color + box-shadow: 4px 4px 0 <same or accent color>. On hover, translate(-2px,-2px) and grow the shadow; on active, shift into the shadow.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -433,7 +433,7 @@ items:
         Apply the "Ripple border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Ripple border" to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Rings ripple outward from the element's border and fade — draws attention to a new item, a live status or a CTA.
       Structure: Accent border on the element; two ::before/::after copies of the border (inset matching, border-radius: inherit) scale out and fade on a loop, the second delayed by half the duration.
       Behavior: Always on, slow (2–3s). Optionally only a few loops after it appears.
@@ -454,7 +454,7 @@ items:
         Apply the "Breathing glow" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Breathing glow" border treatment to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A soft accent halo slowly swells and fades around the border — a calm "this is active / recommended" signal.
       Structure: Accent border; a ::after with the glow box-shadow whose opacity (not the shadow itself) animates between 0.2 and 1.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -474,7 +474,7 @@ items:
         Apply the "Draw from center" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Draw from center" border treatment to the element at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: On hover or focus, the border draws outward from the middle of each side until the box is fully framed (devsnap #16).
       Structure: Two pseudo-elements covering the box: ::before carries top + bottom borders and scales X from 0 to 1, ::after carries left + right borders and scales Y, slightly delayed; transform-origin center.
       Behavior: Transition (≈ 300–400ms) on :hover and :focus-visible; reverses on leave.
@@ -495,7 +495,7 @@ items:
         Apply the "Corner trace on hover" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Corner trace on hover" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: On hover, a line runs from the top-left corner along the top and down the right side, while a second line traces bottom and left from the opposite corner, until they meet (devsnap #11, #13, #18).
       Structure: Two zero-size pseudo-elements in opposite corners with two transparent borders each (top+right, bottom+left). On hover, transition width then height to 100% (transition-delay sequencing), and set the border colors.
       Behavior: Hover and :focus-visible; on leave the lines retract in reverse order. These pseudo-elements are absolutely positioned, so animating their width/height causes no layout shift.
@@ -523,7 +523,7 @@ items:
         Apply the "Sliding edge lines" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Sliding edge lines" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: On hover, a line slides in along the top edge from the left while another slides along the bottom from the right — a crisp effect for buttons and nav links (devsnap #15).
       Structure: overflow: hidden on the element; ::before (top, 2px) starts at translateX(-101%), ::after (bottom) at translateX(101%); both transition to 0 on hover/focus-visible. Optionally the side lines follow with a delay.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -543,7 +543,7 @@ items:
         Apply the "Clockwise segment draw" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Clockwise segment draw" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: The four sides draw one after another, clockwise from the top-left, like a pen outlining the box (devsnap #17).
       Structure: No extra elements: four linear-gradient background layers (one per side) positioned top-left, top-right, bottom-right, bottom-left; animate background-size of each layer in sequence (keyframes or staggered transitions).
       Behavior: Runs once when the element enters view, or on hover/focus-visible for interactive cards.
@@ -572,7 +572,7 @@ items:
         Apply the "Self-drawing SVG border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Self-drawing SVG border" to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: An SVG outline draws itself around the element, holds, then its tail chases the head away — handwritten, crafted feel (devsnap #2).
       Structure: An aria-hidden SVG absolutely covering the element with a <rect> (or the element's shape as a <path>) using pathLength="100", fill="none", vector-effect="non-scaling-stroke"; animate stroke-dashoffset from 100 → 0 (draw) and optionally → -100 (erase).
       Behavior: Draw once on view or on hover/focus-visible; loop only for loading states.
@@ -601,7 +601,7 @@ items:
         Apply the "Tracing line loader" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Tracing line loader" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A highlighted segment runs around the perimeter while something loads or processes — a border-shaped progress indicator (devsnap #27).
       Structure: A ::before slightly outside the element with a 2px accent border; animate clip-path: inset() through four keyframes (top → right → bottom → left) so only a moving part of the border is visible.
       Behavior: Only while the element has a loading class / aria-busy="true"; remove it when done.
@@ -628,7 +628,7 @@ items:
         Apply the "Marching ants" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Marching ants" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: An animated dashed outline that crawls around the element — selection, "drop here", or playful emphasis.
       Structure: Four dashed edges drawn with repeating-linear-gradient backgrounds; animate background-position so dashes move.
       Behavior: Moves slowly; static dashed outline under prefers-reduced-motion.
@@ -649,7 +649,7 @@ items:
         Apply the "Flowing gradient border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Flowing gradient border" to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: The colors of a gradient border flow continuously along the edge, without any pseudo-elements (devsnap #6).
       Structure: Transparent border with two backgrounds: the surface clipped to padding-box and a repeating multi-stop gradient (first and last stop equal) clipped to border-box at 200% width; animate the second layer's background-position from 0% to 200% for a seamless loop.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -675,7 +675,7 @@ items:
         Apply the "Countdown border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Countdown border" to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: The border empties clockwise like a timer — offers that expire, auto-advancing slides, "resend code in 30s", auto-dismissing toasts.
       Structure: Wrapper with padding = border width and a conic-gradient background (accent up to the remaining %, track color after) behind an inner surface. Drive the remaining % with a registered @property --remaining animated linearly over the countdown duration (or set it from a small component each second).
       Behavior: Starts when the element appears; pauses on hover/focus for auto-dismissing UI; fires the expiry action at 0.
@@ -697,7 +697,7 @@ items:
         Apply the "Corner brackets expand" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Corner brackets expand" border treatment to the element at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Four corner brackets stretch along the edges into a full frame, hold, then pull back into corners — a viewfinder / "selected" effect for media and feature tiles.
       Structure: Eight linear-gradient background layers (two per corner) with no-repeat positions at the corners; animate background-size from the bracket length (≈ 16px) to 50% so the brackets meet mid-edge. Trigger on hover/focus-visible or :has(:checked) for selection.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -717,7 +717,7 @@ items:
         Apply the "Rotating gradient border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Rotating gradient border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A gradient stroke that continuously sweeps around the element — draws the eye to a featured card or CTA.
       Structure: Wrapper with overflow: hidden and a small padding (the stroke width); a ::before conic-gradient larger than the box rotates behind; the inner surface covers the middle.
       Behavior: Slow rotation (3–6s, linear, infinite). Stops on prefers-reduced-motion, keeping the static gradient.
@@ -745,7 +745,7 @@ items:
         Apply the "Border beam" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Border beam" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A short beam of light with a bright head travels around the edge of a dark card — AI features, premium plans, "new" cards.
       Structure: Wrapper with overflow: hidden, padding = border width, a dim static border color as background; a ::before far larger than the card holding a narrow conic-gradient arc (transparent → accent → white head → transparent) rotates behind the inner surface. Optional blurred copy for glow.
       Behavior: Slow, linear, infinite (3–6s). Static dim border under reduced motion.
@@ -766,7 +766,7 @@ items:
         Apply the "Gold shimmer border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Gold shimmer border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A metallic gold border with a bright glint sweeping across it — certificates, VIP tiers, awards, luxury products (devsnap #9).
       Structure: Gradient border via padding-box/border-box backgrounds; the border-box layer is a 250%-wide gold gradient with a pale highlight band in the middle; animate its background-position so the glint crosses the border. Optional faint gold outer shadow.
       Behavior: Glint every few seconds (ease-in-out with a pause), or once on hover.
@@ -787,7 +787,7 @@ items:
         Apply the "Morphing blob border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Morphing blob border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: An organic gradient outline that slowly melts between blob shapes — playful frames for avatars, product shots or feature callouts (devsnap #4, #7).
       Structure: Gradient border (padding-box/border-box backgrounds) with an 8-value border-radius (e.g. 60% 40% 55% 45% / 55% 45% 55% 45%); keyframes morph between 3 such shapes over 6–10s, ease-in-out, infinite. Content needs extra padding so it stays inside the curves; images inside use the same border-radius.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -807,7 +807,7 @@ items:
         Apply the "Neon flicker border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Neon flicker border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A glowing neon-tube border that occasionally flickers like a sign — nightlife, gaming, music, retro brands. Works on dark surfaces.
       Structure: Light-colored border plus layered outer and inset box-shadows in the neon color on a ::before; animate only that layer's opacity with stepped keyframes (two quick dips per cycle, long steady stretches).
       Behavior: Flicker at most a couple of times every few seconds — never fast strobing (≤ 3 flashes per second). Steady glow under reduced motion.
@@ -828,7 +828,7 @@ items:
         Apply the "Glitch border" to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Glitch border" to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Every few seconds the border tears into offset red and cyan slices, then snaps back — tech, gaming, error/404 pages.
       Structure: Solid border on the element; ::before and ::after are border copies in two split colors, invisible most of the time; a stepped keyframe briefly shows them with small translate offsets and clip-path: inset() slices, then hides them.
       Behavior: Glitch burst ≤ 300ms every 3–5s, or on hover. None under reduced motion.
@@ -849,7 +849,7 @@ items:
         Apply the "Story ring" border treatment to the element at this marker location, adapted to the site's design system.
     prompt: |
       Apply the "Story ring" border treatment to the element at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A spinning gradient ring with a small gap around an avatar or round thumbnail — "new story", "live now", active member.
       Structure: Round wrapper with padding (ring width) and overflow: hidden; a rotating ::before conic-gradient in brand colors behind; an inner circle in the page background color creates the gap; the avatar image inside. Apply to the round avatar/image at the marker.
       Behavior: Spins slowly while the state is active (unseen story, live); static ring otherwise and under reduced motion.

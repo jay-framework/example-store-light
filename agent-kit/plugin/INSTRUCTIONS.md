@@ -29,6 +29,8 @@ The plugin participates in four CLI commands, each running different hooks:
 | `jay-stack agent-kit`       | Before development | `agentkit` — generates add-menu items, settings tabs, reference data, skills       |
 | `jay-stack validate`        | During development | `validators[].handler` — runs your validation rules against project jay-html files |
 
+**`agentkit` vs `setup` output:** `agentkit` always overwrites its files (package-owned or derived); `setup` never overwrites (user-owned config). Users never edit `agentkit` output — they edit the source it's derived from. See [setup-guide.md](setup-guide.md#file-ownership--the-overwrite-rule).
+
 **`validate-plugin`** validates YOUR plugin's structure. Run it during plugin development.  
 **`validate`** runs your plugin's validators against a PROJECT that uses your plugin. Run it from the project.
 
@@ -73,3 +75,4 @@ The plugin participates in four CLI commands, each running different hooks:
 | File | Plugin | Description |
 | --- | --- | --- |
 | [wix-request-session.md](wix-request-session.md) | wix-server-client | ## Site by default, the caller when the request carries a session |
+| [aiditor-add-menu.md](aiditor-add-menu.md) | aiditor | **Audience:** Plugin authors and AI agents integrating Jay plugins with AIditor. |

@@ -5,11 +5,14 @@ Gallery items describe **how a set of photos is arranged and browsed**. The Add 
 ## Placing a gallery
 
 - Insert at the marker. If the marker is on an existing gallery or image group, rebuild that group in the new pattern and keep its photos, order, captions and links.
+- If that group is **data-bound** (a `forEach` over page data or over a headless component such as `category-products`), keep the binding: nest the `<jay:gallery>` inside the component's tag and render the items with `forEach="$parent.<collection>"` (designer guide, "Gallery over a data collection"). Don't copy the data into static markup.
+- Pure CSS means no gallery engine. If the marker is on a data-bound section, keep the binding and render items with `forEach="$parent.<collection>"` (see Gallery over a data collection).
+- The catalog entry's What it is / Structure / Engine lines define the gallery. A task brief that describes it differently is wrong; follow the entry.
 - Do not restructure the rest of the page.
 
 ## Photos come first
 
-1. Use the site's own photos: media items attached to the request (e.g. wix-media chips — use their URLs and ids as given), images in `public/`, or photos already on the page. Write them into the gallery markup.
+1. Use the site's own photos: media items attached to the request (e.g. wix-media chips — use their URLs and ids as given), images in `public/`, or photos already on the page. Write them into the gallery markup, or bind an existing data collection with `$parent` (see above).
 2. Keep each photo's real aspect ratio unless the pattern crops on purpose (square feeds, cube faces) — then use `object-fit: cover` with a sensible `object-position`.
 3. Every image has meaningful `alt`; captions use `<figure>`/`<figcaption>`.
 4. Performance: `width`/`height` or `aspect-ratio` on every image, `srcset`/`sizes`, `loading="lazy"` below the fold, `fetchpriority="high"` only for a hero's first slide.
@@ -24,7 +27,7 @@ Each item names its engine:
 - **`pointer-track` contract** — cursor-driven effects (tilt, cursor-following previews).
 - **ui-kit `scroll-carousel`** — scroll-snap rows.
 
-Galleries are nested components: import the contract in the page `<head>` **without a key** and place a `<jay:gallery>` / `<jay:pointer-track>` instance at the marker, configured with props. The key-based import is only for the special case in the designer guide — a page-level gallery rendered from a data collection with `forEach` (e.g. a product page's main gallery).
+Galleries are nested components: import the contract in the page `<head>` **without a key** and place a `<jay:gallery>` / `<jay:pointer-track>` instance at the marker, configured with props. Data collections reach the instance through `$parent` (designer guide).
 
 ## Adapting to the design system
 

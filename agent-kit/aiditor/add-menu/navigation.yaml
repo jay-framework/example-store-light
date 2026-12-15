@@ -12,7 +12,7 @@ items:
         Add a "Simple top bar" header at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Simple top bar" header at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A site header with the logo on the left and a row of page links on the right.
       Structure: header > logo link + nav ul. Below the tablet breakpoint the links collapse into a hamburger drawer (see Mobile → Hamburger drawer).
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -34,7 +34,7 @@ items:
         Add a "Top bar with CTA" header at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Top bar with CTA" header at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A header with logo, centered or left links, and a primary call-to-action button on the right (plus optional sign-in link).
       Structure: logo | nav links | secondary link + primary button. The button stays visible next to the hamburger on mobile.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -56,7 +56,7 @@ items:
         Add a "Centered logo split links" header at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Centered logo split links" header at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A symmetric header with the logo in the middle and links split on both sides — fashion, hospitality, editorial.
       Structure: Three-column grid (1fr auto 1fr): left links aligned end, logo center, right links/actions aligned start. Mobile: logo centered, hamburger left, cart/action right.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -78,7 +78,7 @@ items:
         Add a "Transparent → solid on scroll" header at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Transparent → solid on scroll" header at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A header that floats transparently over the hero image and turns into a solid, shadowed bar once the page scrolls.
       Structure: position: fixed/sticky header over the hero; light text/logo variant on the image; on scroll (scroll-driven animation on the root scroller, or a small component toggling a class after ~40px) it gets the surface background, dark text and a shadow.
       Accessibility: Check contrast in both states.
@@ -102,7 +102,7 @@ items:
         Add a "Floating pill nav" header at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Floating pill nav" header at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A detached, rounded navigation bar floating above the content with a margin from the edges — modern product sites.
       Structure: position: sticky; top: spacing token; max-width container; fully rounded; translucent surface with backdrop blur and soft shadow; active link shown as a filled pill.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -124,7 +124,7 @@ items:
         Add a "Mega menu" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Mega menu" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A header link that opens a wide panel with grouped link columns, descriptions and a featured card — large catalogs and SaaS products.
       Structure: Trigger button in the header (aria-expanded); full-width or container-wide panel (popover or ui-kit popover-menu) with 3 link columns (icon + title + one-line description) and a featured image card on the right. On mobile, the groups become accordion sections in the drawer.
       Behavior: Opens on click and on hover (with a short intent delay); Esc and outside click close; arrow keys move within columns.
@@ -148,7 +148,7 @@ items:
         Add a "Hamburger drawer" mobile menu at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Hamburger drawer" mobile menu at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A ☰ button that opens a side drawer with the site links on small screens.
       Structure: Toggle button (aria-expanded, aria-controls) visible below the breakpoint; drawer as <dialog> (showModal for focus trapping) or popover sliding in from the side with a scrim; close button inside; links stacked large.
       Behavior: Esc, scrim click and link click close the drawer; focus returns to the toggle; body scroll locked while open.
@@ -169,7 +169,7 @@ items:
         Add a "Bottom tab bar" mobile navigation at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Bottom tab bar" mobile navigation at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: An app-style bar fixed to the bottom of small screens with 3–5 icon + label tabs.
       Structure: nav fixed bottom (with env(safe-area-inset-bottom) padding), equal-width items with icon above a short label; active item in the accent color. Hidden above the tablet breakpoint where the top nav takes over.
       Accessibility: Labels always visible (not icon-only); aria-current="page" on the active tab.
@@ -190,7 +190,7 @@ items:
         Add a "Full-screen menu" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Full-screen menu" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: The menu button opens a full-screen overlay with oversized links, secondary info and socials — bold, agency-style navigation on all screen sizes.
       Structure: <dialog> covering the viewport with the brand surface color; very large link list (display typography), each link staggering in; contact/social row at the bottom; close button where the toggle was.
       Behavior: Staggered entrance under no-preference motion; Esc closes; focus trapped while open.
@@ -211,7 +211,7 @@ items:
         Add a "Breadcrumbs" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Breadcrumbs" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A trail of links showing where the page sits in the site hierarchy (Home / Shop / Lamps / Item).
       Structure: nav aria-label="Breadcrumb" > ol of links separated by "/" or › (CSS ::before); last item is plain text with aria-current="page". Truncate middle items on mobile.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -233,7 +233,7 @@ items:
         Add a "Pagination" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Pagination" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Previous / numbered pages / next controls under a list or grid of results.
       Structure: nav aria-label="Pagination" with prev, first, nearby pages, ellipsis, last, next; current page highlighted with aria-current="page". On mobile: prev · "Page 3 of 9" · next.
       Accessibility: Prev/next have text labels (visually hidden if icon-only); disabled ends are not links.
@@ -254,7 +254,7 @@ items:
         Add a "Load more" load-more control at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Load more" load-more control at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A button under a list or grid that appends the next batch of items, with a count of what is shown.
       Structure: Grid, then "Showing 12 of 48" text and a centered Load more button; loading state on the button while fetching. Hide the button when everything is loaded.
       Accessibility: Announce newly loaded count (aria-live="polite"); move focus to the first new item.
@@ -275,7 +275,7 @@ items:
         Add a "Back to top" floating button at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Back to top" floating button at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A small floating button in the bottom corner that scrolls back to the top on long pages.
       Structure: An <a href="#top"> (anchor on the page top) fixed bottom-right with an arrow icon; appears after scrolling ~1 viewport (scroll-driven opacity or small component). Smooth scroll via scroll-behavior unless reduced motion.
       Accessibility: aria-label="Back to top"; visible focus ring.
@@ -298,7 +298,7 @@ items:
         Add a "Step indicator" progress stepper at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Step indicator" progress stepper at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Numbered steps joined by a line showing completed, current and upcoming steps — checkout, onboarding, multi-step forms.
       Structure: ol of steps; each has a circle (✓ for done, number otherwise) and a label; connectors between. Collapses to "Step 2 of 4" + bar on mobile.
       Accessibility: aria-current="step" on the current step; completed steps announce "completed".
@@ -319,7 +319,7 @@ items:
         Add a "Sticky section nav" section navigation at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Sticky section nav" section navigation at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A secondary bar of anchor links under the header that sticks while scrolling a long page and jumps to its sections (Overview · Features · Pricing · FAQ).
       Structure: nav with anchor links to section ids, position: sticky; top: header height; horizontally scrollable on mobile. Set scroll-padding-top on html so sections are not hidden under the bars. Optional active-section highlight (see Table of contents with scroll spy).
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -341,7 +341,7 @@ items:
         Add a "Table of contents with scroll spy" table of contents at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Table of contents with scroll spy" table of contents at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A sticky list of the page's headings beside a long article, highlighting the section currently being read.
       Structure: aside > nav aria-label="On this page" with links to heading ids (generate ids from the headings); sticky in a sidebar column; collapses to a dropdown at the top on mobile.
       Behavior: A small component with IntersectionObserver marks the visible section link (aria-current="location"); clicking scrolls smoothly (unless reduced motion).
@@ -362,7 +362,7 @@ items:
         Add a "Sliding-indicator tabs" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Sliding-indicator tabs" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Tabs whose underline (or pill) glides from the old tab to the new one when switching.
       Structure: Tab bar with a single indicator element positioned under the active tab; move it with transform/width transitions (CSS anchor positioning where supported, else a small component measuring the active tab).
       Accessibility: role="tablist"/"tab"/"tabpanel", aria-selected, arrow-key navigation.
@@ -384,7 +384,7 @@ items:
         Add a "Grouped sidebar" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Grouped sidebar" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A vertical sidebar of links organised in labeled groups — docs, dashboards, account settings.
       Structure: nav aria-label with group headings (small caps label) and ul of links; active link with background tint; becomes a drawer on mobile.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -404,7 +404,7 @@ items:
         Add a "Collapsible icon rail" sidebar navigation at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Collapsible icon rail" sidebar navigation at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A sidebar that collapses to a narrow strip of icons and expands to show labels — app dashboards.
       Structure: nav with icon + label links; a toggle button switches a data-collapsed attribute (persist the choice); collapsed width shows icons only with tooltips; transition the width.
       Accessibility: Labels remain in the DOM (visually hidden when collapsed) so links keep accessible names; toggle has aria-expanded.

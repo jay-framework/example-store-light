@@ -12,7 +12,7 @@ items:
         Add an "Uniform grid" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Uniform grid" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: An even grid of same-size photos — the dependable default for portfolios, products and team photos.
       Structure: CSS grid with repeat(auto-fill, minmax(<min tile>, 1fr)) or fixed 4/3/2 columns by breakpoint; every tile shares one aspect-ratio with object-fit: cover; gap from spacing tokens.
       Behavior: Optional subtle hover zoom inside the frame (Motion → Image zoom in frame).
@@ -35,7 +35,7 @@ items:
         Add a "Captioned grid" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Captioned grid" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A grid of photos each with a small number and title below — collections, projects, case studies.
       Structure: Grid of <figure> items: photo (fixed aspect-ratio) then <figcaption> with an index number (01, 02…) and title, optional one-line description; 4 columns desktop, 2 mobile.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -57,7 +57,7 @@ items:
         Add a "Masonry" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Masonry" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos of mixed orientations packed into columns without gaps — keeps every photo uncropped.
       Structure: CSS columns (column-count 3 / 2 / 1 by breakpoint, column-gap) with items break-inside: avoid and margin-bottom = gap; photos at natural aspect ratio. Order runs down each column — mention that to the user if order matters.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -79,7 +79,7 @@ items:
         Add a "Social feed grid" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Social feed grid" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A square-cropped photo grid like an Instagram profile, with a hover overlay showing likes/comments or a caption.
       Structure: Grid of square links (aspect-ratio: 1, object-fit: cover), 3 columns at all sizes; overlay with icon + count appears on hover and focus-visible. A header row with avatar, handle and follow button is optional. If an Instagram/social plugin is installed, bind to its feed; otherwise use site photos and link to the profile.
       Accessibility: Overlay text is also available to screen readers (in the link text or aria-label).
@@ -102,7 +102,7 @@ items:
         Add a "Justified rows" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Justified rows" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Rows of equal height where each photo's width follows its aspect ratio and every row fills the width exactly — Flickr/Google Photos style.
       Structure: Flex-wrap container; each item flex-grow: <aspect ratio> and flex-basis: calc(<row height> * <aspect ratio>) with a fixed height; images object-fit: cover. A last ::after spacer with flex-grow: 10 stops the final row stretching. Aspect ratios come from the photo data (width/height).
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -132,7 +132,7 @@ items:
         Add a "Mosaic collage" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Mosaic collage" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A collage of mixed tile sizes around one hero photo — a curated, magazine-like grid.
       Structure: 4-column grid with grid-auto-flow: dense; repeating span pattern (hero 2×2, tall 1×2, wide 2×1, small 1×1) via :nth-child; 2 columns on mobile with the hero spanning both.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -154,7 +154,7 @@ items:
         Add a "Filterable grid" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Filterable grid" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Category chips above a grid filter which photos show, with tiles smoothly reflowing — portfolios by type, products by collection.
       Structure: Chips are radio inputs (All + one per category from the data); items carry data-tags; CSS hides non-matching items with :has() (.gallery:has(#f-arch:checked) .item:not([data-tags~="arch"]) { display: none }). For the animated reflow, wrap the change in document.startViewTransition() in a small page-component handler and give items view-transition-name.
       Accessibility: Chips are a fieldset with legend; announce the result count (aria-live).
@@ -177,7 +177,7 @@ items:
         Add a "Checkerboard" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Checkerboard" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos alternate with empty cells (or text cells) in a checkerboard — airy, gallery-wall rhythm.
       Structure: 6-column grid (3 on mobile) of square cells; items placed on alternating cells per row (row 1: columns 1,3,5; row 2: 2,4,6 …) with :nth-child grid-column rules, or interleave caption cells (number + title) in the empty squares.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -199,7 +199,7 @@ items:
         Add an "Editorial scatter" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Editorial scatter" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos of different sizes scattered across a wide grid with generous white space and small numbered captions — an art-book, gallery-wall layout.
       Structure: 12-column grid with explicit placements per item (grid-column / grid-row spans, some offset with align-self: end), sizes varying 2–5 columns; each photo with a tiny "01" caption below. Collapses to a 2-column staggered layout on mobile.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -223,7 +223,7 @@ items:
         Add a "Numbered list with thumbs" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Numbered list with thumbs" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A typographic list of titles with numbers and a small thumbnail at the end of each row — projects, chapters, menu items.
       Structure: Ordered list of links: number, large title (display type), optional meta, small thumbnail aligned right; hairline dividers between rows; thumbnail grows slightly on hover.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -245,7 +245,7 @@ items:
         Add an "Index list with cursor preview" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Index list with cursor preview" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A big typographic index of titles; hovering a title shows its photo floating next to the cursor and following it — the signature portfolio interaction.
       Structure: List of large title links over the page background; one absolutely positioned preview layer inside the surface; each row's photo is in the layer and shown when its row is hovered (data-pointer-hover / :has()); the preview translates to var(--pointer-px)/var(--pointer-py) with a slight lag (transition) and scale-in.
       Behavior: On touch / no hover: show a small thumbnail at the end of each row instead (Numbered list with thumbs).
@@ -269,7 +269,7 @@ items:
         Add a "Titles over full-bleed photo" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Titles over full-bleed photo" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A full-bleed photo with a stack of large centered titles over it; hovering or focusing a title swaps the background to that title's photo.
       Structure: Section with all photos stacked absolutely (only the first visible) under a scrim, and a centered list of title links (small number above each). CSS :has() shows the matching photo: .stage:has(li:nth-child(2) :is(:hover,:focus-visible)) .bg:nth-child(2) { opacity: 1 }. Crossfade with a long transition.
       Accessibility: Check title contrast over every photo + scrim (design-system-validator contrast). Titles are links to the detail pages.
@@ -294,7 +294,7 @@ items:
         Add a "Hover-reveal text grid" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Hover-reveal text grid" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A dark grid of cells showing only numbers and titles; hovering or focusing a cell fills it with its photo — bold, minimal, editorial.
       Structure: Grid with hairline cell borders on the dark surface token; each cell is a link with number (top-left) and centered title; the photo sits behind at opacity 0 and fades/scales in on :hover and :focus-visible while the text inverts for contrast. Empty filler cells keep the grid rhythm.
       Behavior: Touch: tapping navigates; consider showing all photos dimmed on small screens.
@@ -317,12 +317,12 @@ items:
         Add a "Simple slideshow" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Simple slideshow" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: One photo at a time with round previous/next buttons over it — a clean, image-first slideshow.
       Structure: Container with the slides (photos fill the frame), two round icon buttons centered at the bottom or at the sides, optional counter. Swipe on touch.
       Accessibility: Section labelled, aria-roledescription="carousel"; buttons labelled "Previous/Next photo".
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Slide (or Fade) recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Slide (or Fade) recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -340,7 +340,7 @@ items:
         Add a "Snap-center carousel" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Snap-center carousel" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A horizontal swipe gallery where the active photo snaps to the center and its neighbours peek in from the sides.
       Structure: Scroll-snap row with container padding so first/last can center; items ≈ 70–80% of the width, scroll-snap-align: center; optional prev/next buttons.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -362,11 +362,11 @@ items:
         Add a "Split slideshow" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Split slideshow" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A slideshow where each slide pairs a text panel (headline, line, button) with a photo — services, stays, menu highlights.
       Structure: Each slide is a two-column row: text panel on a design-system surface color + photo; small prev/next buttons inside the text panel; stacks photo-first on mobile. Text and photo crossfade together.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -384,12 +384,12 @@ items:
         Add a "Full-bleed hero slideshow" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Full-bleed hero slideshow" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: An edge-to-edge photo slideshow with a large title and short text over each slide, dots and a "01 — 12" counter — a hero for architecture, travel, real estate.
       Structure: Full-bleed section (≈ 80svh); slides crossfade; per slide a centered title, one-line description; bottom: dot buttons (thumbs ref with small buttons) and side arrows; counter at the top. Gradient scrim behind text.
       Accessibility: Dots are buttons labelled "Show photo N"; first slide image fetchpriority="high".
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -409,11 +409,11 @@ items:
         Add a "Shaped-mask slideshow" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Shaped-mask slideshow" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos shown through an organic shape (blob, arch or pill) on a soft surface, with a big "01" counter, an uppercase title and chunky square arrows — crafts, studios, wellness.
       Structure: Centered column: counter, title, the photo frame with border-radius blob shape (or clip-path / mask-image for arches), square icon buttons below. The mask stays fixed while photos crossfade inside; the shape can morph slightly between slides.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -431,12 +431,12 @@ items:
         Add a "Ken Burns crossfade" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Ken Burns crossfade" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A slow, cinematic autoplaying slideshow: each photo gently zooms and drifts while the next one crossfades in, with a thin progress bar and a pause button.
       Structure: Stacked slides crossfading (≈ 1.2s); the active slide's image animates scale 1 → 1.12 and a small translate over the slide duration; a progress bar animates per slide; play/pause button (playToggle) and counter in a corner. Autoplay ≈ 6000ms.
       Behavior: Pauses on hover/focus; no autoplay or zoom under reduced motion (static crossfade on arrow click).
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade (Ken Burns) + Autoplay recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade (Ken Burns) + Autoplay recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -456,12 +456,12 @@ items:
         Add a "Progress stories" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Progress stories" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A vertical, Instagram-stories style viewer: segmented progress bars on top, tap left/right halves to go back/forward, auto-advancing — behind-the-scenes, product drops, event recaps.
       Structure: 9:16 card (full-screen on mobile, in a dialog or inline on desktop); one progress segment per item (thumbs ref — segments are buttons), the active segment fills over the autoplay duration, earlier ones full; avatar + title header; two invisible half-width buttons for prev/next.
       Behavior: Pause while pressed (pointerdown) and on hover/focus; playToggle visible; reduced motion → no autoplay, manual taps only.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Autoplay (progress per slide) recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Autoplay (progress per slide) recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -479,11 +479,11 @@ items:
         Add a "Bottom filmstrip" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Bottom filmstrip" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A large main photo with a strip of thumbnails below; the active thumbnail is highlighted — product galleries, property photos.
       Structure: Main stage (container) with the photos crossfading; below it the thumbs ref holding one button per photo (same order) in a horizontal scroll-snap row; optional arrows on the stage and a counter.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -501,11 +501,11 @@ items:
         Add a "Vertical thumb rail" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Vertical thumb rail" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: Thumbnails stacked in a column beside the main photo — the classic e-commerce product gallery.
       Structure: Two columns: narrow thumbs column (scrollable when long) and the main stage; on mobile the rail becomes a horizontal strip under the stage or dots.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -523,12 +523,12 @@ items:
         Add an "Overlay filmstrip" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Overlay filmstrip" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A full-bleed photo with its title and text over it and a frosted-glass filmstrip of thumbnails floating at the bottom with a counter and arrows.
       Structure: Full-bleed stage; title + description bottom-left over a scrim; a translucent (backdrop-filter) bar at the bottom holding the counter pill, the thumbs row (horizontally scrollable) and prev/next buttons.
       Accessibility: Check contrast of text on the glass bar; provide a solid fallback.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -548,11 +548,11 @@ items:
         Add an "Editorial split with counter" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Editorial split with counter" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A calm, editorial viewer: photo on one side, large title and descriptive text on the other with a "(01 / 12)" counter and arrows, and a thumbnail row along the bottom.
       Structure: Grid: photo (≈ 45%) | text column (title in display type, paragraph, counter + arrows at the bottom); full-width thumbs row under both. Text crossfades with the photo; stacks on mobile.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Fade + Thumbnails recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -572,7 +572,7 @@ items:
         Add a "Scroll stacking gallery" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Scroll stacking gallery" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Large photos pin to the top one after another as you scroll, piling onto each other while those underneath shrink and dim — a storytelling sequence.
       Structure: List of photo cards each position: sticky with top: calc(header + var(--i) * 16px); cards underneath scale/dim with a view() timeline (animation-range: exit). Plain stacked list without support or on reduced motion. Reuses Motion → Stacking cards technique.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -594,12 +594,12 @@ items:
         Add a "Swipe deck" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Swipe deck" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos stacked like a deck of cards; swiping or pressing next flings the top card away and the next one rises — playful product or portfolio browsing.
       Structure: Deck container with items overlapping (grid-area 1/1); under-cards offset and scaled by --abs-offset; [data-gallery-state="prev"] flies off with translate + rotate; loop off so the deck ends (show a restart button when atEnd).
       Behavior: Swipe on touch, arrows on desktop, ←/→ keys.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Stack / deck recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Stack / deck recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -617,11 +617,11 @@ items:
         Add a "Cycling stack" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Cycling stack" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A neat pile of photos where the front photo slides out and tucks behind the pile, bringing the next one forward — an endless, tactile loop.
       Structure: Like the deck recipe with loop on: items with --offset < 0 (just passed) animate out sideways then return at the back (z-index from --abs-offset); keyframe the transition of the "prev" state: translate out, then translate back under the pile. Optional autoplay with pause.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Stack / deck (loop on, front card tucks behind) recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Stack / deck (loop on, front card tucks behind) recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -639,12 +639,12 @@ items:
         Add a "Polaroid pile" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Polaroid pile" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos as white-bordered prints scattered at random angles in a loose pile; clicking a print lifts it to the top and straightens it — weddings, travel, personal brands.
       Structure: Items positioned around a center with fixed pseudo-random rotation and offset per --i; each print has a thick bottom border with a handwritten-style caption; the active item gets top z-index, rotate 0 and slight scale; clicking a print brings it to the top (the engine activates clicked non-active items).
       Accessibility: Prints are buttons with the photo alt as name; arrow keys cycle.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Stack / deck (Polaroid pile variant) recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Stack / deck (Polaroid pile variant) recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -662,7 +662,7 @@ items:
         Add a "Fanned cards" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Fanned cards" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A tidy stack of photos that fans out like a hand of cards on hover or focus, inviting a click into the collection — album covers, category entry points.
       Structure: Small stack of 3–5 photos absolutely positioned with transform-origin at the bottom center; on :hover/:focus-within each card rotates by (var(--i) - middle) * 10deg and lifts; the whole stack is one link to the collection.
       Behavior: Touch: show the fanned state statically.
@@ -685,12 +685,12 @@ items:
         Add a "Coverflow" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Coverflow" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: The active photo faces the viewer at full size while its neighbours fan out at an angle in perspective on both sides — music, books, products, portfolios.
       Structure: Items layered in one grid cell; transform from --offset: translateX(offset * 55%), rotateY(clamp(-1, offset, 1) * -45deg), scale down by distance; z-index from --abs-offset; perspective on the container; optional reflection with -webkit-box-reflect or a mirrored gradient. Arrows, keys and swipe.
       Behavior: Clicking a side cover brings it to the front (the engine activates clicked non-active items); clicking the front cover follows its link. Reduced motion: no 3D, plain crossfade.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Coverflow recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Coverflow recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -710,12 +710,12 @@ items:
         Add a "3D ring carousel" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "3D ring carousel" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Photos arranged on a rotating cylinder in 3D space; next/prev turns the ring to bring the next photo to the front — a showpiece for portfolios and launches.
       Structure: Stage with perspective; ring element (the container) with transform-style: preserve-3d rotated by --index × (360deg / --count); each item rotated by --i × (360deg / --count) and pushed out with translateZ(--radius); back faces hidden or dimmed. 6–12 items work best.
       Behavior: Arrows, keys, swipe; optional slow autoplay with pause. Reduced motion: falls back to a flat fade slideshow (unset the 3D transforms in the media query).
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — 3D ring recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — 3D ring recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -735,12 +735,12 @@ items:
         Add a "Cube slideshow" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Cube slideshow" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Each next/prev turns a 3D cube a quarter-turn to reveal the next photo on its side face — bold transitions for campaigns and launches.
       Structure: 4 faces (or more items by reusing faces: show item content on the face at --offset ±1 only); container rotateY(--index × -90deg) with translateZ(-half width); faces rotateY(i × 90deg) translateZ(half width).
       Behavior: Reduced motion: crossfade instead of rotating.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Cube recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Cube recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -758,7 +758,7 @@ items:
         Add a "Tilt grid" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Tilt grid" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A grid of photo cards that tilt toward the cursor in 3D with a soft moving glare, then settle back — tactile, premium portfolio and product grids.
       Structure: Grid inside the pointer-track surface; each card has data-pointer-item; [data-pointer-hover] cards rotateX/rotateY from --item-y/--item-x (≤ 8–10deg) and scale slightly; a ::after radial-gradient glare positioned from --item-x/--item-y.
       Behavior: Mouse/trackpad only (pointer: fine); keyboard focus gets a static lift.
@@ -781,7 +781,7 @@ items:
         Add a "Depth tunnel" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Depth tunnel" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: While scrolling a pinned section, photos float toward the viewer out of the depth at different positions, like flying through a gallery — immersive storytelling.
       Structure: Tall section with a sticky, full-viewport stage (perspective ≈ 800px); photos absolutely placed at different x/y with translateZ animated from far (-2000px) to past the viewer via a view()/scroll() timeline, each with its own animation-range so they arrive in sequence; fade near the end. Static scattered collage on reduced motion or without scroll-driven animation support.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -805,7 +805,7 @@ items:
         Add a "Curved wall carousel" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Curved wall carousel" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A horizontal row of photos bent into a concave wall around the viewer; scrolling slides photos along the curve — panoramic, cinematic browsing.
       Structure: Scroll-snap row (scroll-carousel) with perspective on the row; each item rotated by its distance from the viewport center using a view() timeline (animation-range: cover) — rotateY from +35deg to -35deg and slight translateZ — so the row looks curved while you scroll. Flat snap row without support or under reduced motion.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -829,7 +829,7 @@ items:
         Add a "Dual marquee rows" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Dual marquee rows" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Two rows of photos drifting endlessly in opposite directions — lively, ambient gallery for brands, events and agencies.
       Structure: Two overflow-hidden tracks, each with its photo list duplicated (duplicate aria-hidden, alt=""); track A animates translateX(0 → -50%), track B the reverse; edge fade with mask-image; pause on hover/focus. Reuses Motion → Infinite marquee.
       Behavior: Static wrapped rows under reduced motion.
@@ -854,7 +854,7 @@ items:
         Add an "Expanding panels" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Expanding panels" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Tall photo strips side by side; the hovered or focused strip widens to reveal the full photo and its caption while the others narrow — an elegant way to show 4–6 highlights.
       Structure: Flex row of links; each panel flex: 1 with a photo cover; :hover/:focus-visible panel → flex: 4 (transition flex-grow) and caption fades in; first panel expanded by default (.row:not(:hover, :focus-within) > :first-child). Becomes a vertical accordion of rows on mobile.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -876,7 +876,7 @@ items:
         Add a "Horizontal scroll-jack" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Horizontal scroll-jack" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A section that pins while vertical scrolling pans a wide track of photos sideways — the photos glide by as the reader scrolls down.
       Structure: Outer section height ≈ (track width / viewport width) × 100vh; inner sticky full-viewport frame; the track translateX from 0 to -(track width - viewport) driven by a view() timeline on the outer section (animation-range: contain). Without support or under reduced motion: a normal horizontal scroll-snap row.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -907,7 +907,7 @@ items:
         Add a "Parallax columns" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Parallax columns" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Three columns of photos that move at different speeds — and the middle one in the opposite direction — as the page scrolls, creating a rich, layered collage.
       Structure: Grid of 3 columns, each a stack of photos; columns translate on Y via a view() timeline on the section with different ranges (e.g. -10%, +15%, -20%); the section clips overflow. Equal-speed static columns on reduced motion.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -931,7 +931,7 @@ items:
         Add a "Zoom-in reveal" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Zoom-in reveal" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A small photo in the middle of a pinned section grows to fill the whole screen as you scroll, often with surrounding photos flying outward — a dramatic chapter opener.
       Structure: Tall section with a sticky full-viewport stage; the center photo animates from scale ≈ 0.3 (or a small clip-path inset) to full-bleed via a view() timeline; satellite photos translate outward and fade; a title fades in at the end. Static full-bleed photo on reduced motion.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
@@ -955,11 +955,11 @@ items:
         Add a "Grid + lightbox" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Grid + lightbox" gallery at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A photo grid where clicking a photo opens it large in a dialog with previous/next arrows, a counter and a close button.
       Structure: Grid of buttons (data-gallery-open="<n>") and a <dialog ref="dialog"> sibling holding the full-size slides in the same order, prev/next, counter and close. Esc, backdrop click and the close button close it; focus returns to the clicked photo.
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Lightbox recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Lightbox recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -977,11 +977,11 @@ items:
         Add a "Lightbox with filmstrip" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Lightbox with filmstrip" gallery at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A full-screen photo viewer with the photo, its caption and details, and a filmstrip of thumbnails along the bottom for jumping around.
       Structure: The Lightbox recipe with a dialog styled full-screen on the dark/overlay surface: header (counter, close), stage (photo object-fit: contain), caption area (title + description), thumbs row (scrollable, active outlined).
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Lightbox + Thumbnails recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Lightbox + Thumbnails recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:
@@ -1001,12 +1001,12 @@ items:
         Add a "Zoom-from-thumbnail lightbox" gallery at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Zoom-from-thumbnail lightbox" gallery at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Clicking a photo makes it grow smoothly from its place in the grid into the full-screen viewer, and shrink back on close — continuous, app-like.
       Structure: The Lightbox recipe plus a view transition: a small page-component handler wraps opening/closing in document.startViewTransition() and gives the clicked thumbnail and the active dialog photo the same view-transition-name for the duration. Without support it simply opens.
       Behavior: Reduced motion: no morph (skip startViewTransition).
       Images: use the site's own photos — media items attached to this request (e.g. wix-media URLs), images in public/, or photos already on the page — written into the gallery markup. Keep real aspect ratios and alt text, set width/height, srcset/sizes and loading="lazy" below the fold. Only fall back to placeholders when no photos fit, and say so in your reply.
-      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Lightbox (with a view transition) recipe. Only a page-level gallery rendered from a data collection with forEach uses the key-based import (special case in the guide).
+      Engine: use headless @jay-framework/aiditor-galleries / contract gallery as a nested component — import it without a key and place a <jay:gallery> instance at the marker, with the photos inside its container. Read agent-kit/designer/aiditor-galleries.md — Lightbox (with a view transition) recipe. If the marker is on a data-bound section (e.g. products from a headless component), keep its binding: nest the <jay:gallery> inside that component's tag and render items with forEach="$parent.<collection>" (guide: Gallery over a data collection).
       Adapt to this site: the Add Menu preview is a skeleton with tonal photo placeholders — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
       Read agent-kit/aiditor/skills/aiditor-galleries/guide.md for the full Galleries rules.
     presentation:

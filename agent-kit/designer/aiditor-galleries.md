@@ -43,33 +43,54 @@ Galleries are **nested components**: import the contract **without a key** and p
 </jay:gallery>
 ```
 
-Inside `<jay:gallery>`, bindings resolve to the gallery's own tags (`{position}`, `{atEnd}` …), not to page data, and props arrive as attribute strings. So **write the photos into the gallery markup**: attached media items (e.g. wix-media URLs), images in `public/`, or photos already on the page. Configure the engine with props (`loop`, `autoplay`, `startIndex`, `swipe`).
+Inside `<jay:gallery>`, un-prefixed bindings resolve to the gallery's own tags (`{position}`, `{atEnd}` …), and props arrive as attribute strings. Configure the engine with props (`loop`, `autoplay`, `startIndex`, `swipe`). Photos come from one of two places:
 
-### Special case — page-level gallery from a collection
+- **Fixed photos:** write them into the gallery markup. Use attached media items (e.g. wix-media URLs), images in `public/`, or photos already on the page.
+- **A data collection** (page data, or a headless component's list such as `category-products`): keep the data binding and render the items with `forEach="$parent.<collection>"`. See below.
 
-Only when the gallery _is_ the page's main view of a data collection rendered with `forEach` (e.g. the main photo gallery of a product page, a CMS album page) import it **with a key** at page level, because a `forEach` over page data cannot run inside an instance:
+### Gallery over a data collection (`$parent`)
+
+`$parent.` reaches the scope that **contains** the `<jay:gallery>` tag (see `jay-html-components.md`, "Binding page data inside a region"). Inside the item's `forEach`, un-prefixed bindings are the item's fields again.
+
+Page collection (e.g. a product page's photos):
 
 ```html
-<script
-  type="application/jay-headless"
-  plugin="@jay-framework/aiditor-galleries"
-  contract="gallery"
-  key="mainGallery"
-></script>
-...
-<div ref="mainGallery.container" class="slides" data-gallery-loop="true">
-  <figure forEach="photos" trackBy="id"><img src="{url}" alt="{alt}" /></figure>
-</div>
-<button ref="mainGallery.prev" aria-label="Previous photo">‹</button>
-<button ref="mainGallery.next" aria-label="Next photo">›</button>
-<p aria-live="polite">{mainGallery.position}</p>
+<jay:gallery loop="true">
+  <div ref="container" class="slides" tabindex="0">
+    <figure forEach="$parent.photos" trackBy="id">
+      <img src="{url}" alt="{alt}" width="{width}" height="{height}" />
+    </figure>
+  </div>
+  <button ref="next" aria-label="Next photo">›</button>
+</jay:gallery>
 ```
 
-Key-based imports take no props — configure them with `data-gallery-loop`, `data-gallery-autoplay` (ms), `data-gallery-swipe`, `data-gallery-start` on the container. Don't use the key-based form for galleries placed inside sections or components.
+A headless component's collection: nest the gallery **inside** that component's tag, so `$parent` is the component's ViewState. When you restyle an existing data-bound section as a gallery, **keep its data binding** and only move the item markup into the gallery container:
+
+```html
+<jay:category-products categorySlug="best-sellers" limit="8">
+  <section aria-roledescription="carousel" aria-label="Best sellers">
+    <jay:gallery loop="true">
+      <div ref="container" class="coverflow" tabindex="0">
+        <a forEach="$parent.products" trackBy="_id" href="{productUrl}">
+          <img src="{thumbnail.url}" alt="{thumbnail.altText}" />
+          <h3>{name}</h3>
+          <p>{price}</p>
+        </a>
+      </div>
+      <button ref="prev" aria-label="Previous product">‹</button>
+      <button ref="next" aria-label="Next product">›</button>
+    </jay:gallery>
+  </section>
+</jay:category-products>
+```
+
+- `$parent` climbs **one** scope: a gallery nested in `category-products` sees the component's tags, not the page's.
+- Don't put `data-gallery-state="active"` on a `forEach` item: it repeats on every item, so before hydration all of them are "active" and stack on top of each other. Style the not-yet-hooked state with `:first-child` instead (see **Before hydration** below).
+- Keep each item simple: one link per item, with the engine handling navigation. Refs written inside `<jay:gallery>` belong to the gallery, not to the outer component.
 
 **Page rules:**
 
-- A page may not import the same contract both key-based and instance-based — add `as="<alias>"` to one import (validation error otherwise).
 - `<body>` must have a single root element (wrap sections in one `<main>`), as everywhere in jay-html.
 
 ## Refs (all optional except `container`)
@@ -97,7 +118,19 @@ Written on the client whenever the index or the items change:
 | every item      | `--i` (its index), `--offset` (`i − index`, shortest way round when looping), `--abs-offset`, `data-gallery-state` = `active` \| `prev` \| `next` \| `before` \| `after`, `aria-current="true"` on the active one |
 | thumbs children | `aria-current="true"` on the active thumb                                                                                                                                                                         |
 
-**Before hydration** no hooks exist. Mark the first item `data-gallery-state="active"` in the markup and make the unhooked state sensible (items hidden or stacked at rest) so nothing flashes.
+**Before hydration** no hooks exist. Make the unhooked state sensible (items hidden or stacked at rest, the first one shown) so nothing flashes:
+
+- Fixed photos in the markup: mark the first item `data-gallery-state="active"`.
+- Items from `forEach`: no marker. Show the first child instead:
+
+```css
+.coverflow > :not([data-gallery-state]) {
+  opacity: 0;
+}
+.coverflow > :not([data-gallery-state]):first-child {
+  opacity: 1;
+}
+```
 
 ## Recipes
 

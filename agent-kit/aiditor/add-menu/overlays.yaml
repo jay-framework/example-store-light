@@ -12,7 +12,7 @@ items:
         Add a "Modal dialog" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Modal dialog" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A centered panel over a dimmed page for focused tasks — a short form, details, or a message.
       Structure: <dialog> with heading, body, actions row (secondary + primary) and a close button; ::backdrop for the scrim; max-width ≈ 32–40rem, scrolls internally if tall.
       Reference sketch (structure and the key technique only — style it with the site's tokens):
@@ -39,7 +39,7 @@ items:
         Add a "Confirm dialog" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Confirm dialog" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A small dialog asking the user to confirm a destructive or important action (delete, leave, cancel subscription).
       Structure: Icon + title stating the action, one line of consequence, Cancel (default focus) and a destructive-colored confirm button naming the action ("Delete project").
       Accessibility: role="alertdialog" semantics via <dialog>; focus starts on Cancel; scrim click does NOT confirm.
@@ -60,7 +60,7 @@ items:
         Add a "Video modal" video dialog at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Video modal" video dialog at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A play button or thumbnail that opens the video in a large dialog and plays it.
       Structure: Trigger = thumbnail with play icon; <dialog> containing a 16:9 player (<video> or provider embed added only when opened); close button outside the video corner.
       Behavior: Play on open, pause/stop and unload on close.
@@ -82,7 +82,7 @@ items:
         Add an "Image lightbox" at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Image lightbox" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Clicking a gallery image opens it large on a dark backdrop with previous/next arrows, a counter and caption.
       Structure: Gallery thumbnails are buttons/links; a <dialog> shows the current image (object-fit: contain, max 90vw/85vh), ‹ › buttons, "3 / 12" counter, caption, close button. Current index in ViewState.
       Behavior: Arrow keys and swipe navigate; Esc closes; preload neighbours.
@@ -104,7 +104,7 @@ items:
         Add a "Full-screen takeover" full-screen dialog at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Full-screen takeover" full-screen dialog at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: An overlay that covers the whole viewport for an immersive task — search, booking flow, product configurator, story.
       Structure: <dialog> sized to 100dvw × 100dvh with its own top bar (title + close), scrollable body and optional sticky footer actions. Slides up on open.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -124,7 +124,7 @@ items:
         Add a "Side drawer" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Side drawer" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A panel that slides in from the side over the page — filters, settings, details, navigation.
       Structure: <dialog> styled as a full-height panel (width ≈ min(24rem, 90vw)) docked to the inline end, with header (title + close), scrollable body and footer actions; slides in with transform.
       Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
@@ -144,7 +144,7 @@ items:
         Add a "Bottom sheet" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Bottom sheet" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A panel rising from the bottom edge with a grab handle — mobile-first actions, filters, share menus.
       Structure: <dialog> anchored to the bottom, full width on mobile (centered dialog on desktop), rounded top corners, grab handle, max-height ≈ 85dvh with internal scroll; padding for env(safe-area-inset-bottom).
       Behavior: Slides up; optional drag-down-to-close on touch (small component); Esc and scrim click close.
@@ -165,7 +165,7 @@ items:
         Add a "Slide-over cart" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Slide-over cart" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A polished cart drawer: line items with thumbnails and quantity steppers, free-shipping progress, subtotal and a big checkout button.
       Structure: Side drawer (see Side drawer) containing: header with item count, a progress bar toward a free-shipping threshold, scrollable list of items (thumb, name, variant, stepper, price, remove), sticky footer with subtotal, note and full-width checkout button. Empty state with a CTA back to shopping.
       Behavior: Opens when an item is added; quantity changes update totals live. If a commerce plugin (e.g. wix-stores) is installed, bind to its cart contract instead of local state.
@@ -186,7 +186,7 @@ items:
         Add a "Click dropdown menu" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Click dropdown menu" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A button that opens a small menu of actions or links below it — account menus, "More" actions, sort options.
       Structure: Button with popovertarget (aria-haspopup="menu") + a [popover] element positioned under it (CSS anchor positioning with a fallback), containing menu items, optional separators and icons.
       Behavior: Light dismiss (outside click, Esc); arrow keys move through items; selecting an item closes the menu.
@@ -208,7 +208,7 @@ items:
         Add a "Context menu" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Context menu" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A menu that appears at the pointer on right-click (or long-press, or a ⋯ button) over an item — file lists, canvases, tables.
       Structure: A [popover] menu positioned at the pointer coordinates by a small component listening to contextmenu on the target; also reachable via a visible ⋯ button and Shift+F10 for keyboard users.
       Behavior: Keeps inside the viewport (flip near edges); light dismiss; arrow-key navigation.
@@ -229,7 +229,7 @@ items:
         Add a "Speed-dial button" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Speed-dial button" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: A round floating action button in the corner that fans out a few labeled actions when pressed.
       Structure: Fixed-position FAB (aria-expanded) controlling a [popover] list of 3–5 small action buttons with labels, stacked above it; the + icon rotates to × when open.
       Accessibility: Each action has a visible label (or tooltip + aria-label); Esc closes; focus moves to the first action.
@@ -250,7 +250,7 @@ items:
         Add a "Rich hover card" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Rich hover card" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: Hovering (or focusing) a name, link or avatar shows a rich preview card — profile, product or link preview with image, details and an action.
       Structure: Trigger link + a [popover] card anchored above/below it (anchor positioning) with cover image, avatar, name, one-line bio, 2–3 stats and a follow/view button. Small arrow pointing at the trigger.
       Behavior: Opens after a short hover delay (~300ms) and on focus; stays open while the pointer is over the card; Esc closes. On touch, the trigger just navigates.
@@ -272,7 +272,7 @@ items:
         Add a "Command palette" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Command palette" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A ⌘K / Ctrl+K search dialog that finds pages, actions and content as you type, grouped into sections with keyboard hints.
       Structure: Modal <dialog> near the top: search input (combobox), results listbox grouped by heading (Pages, Actions, Recent), each row with icon, label and shortcut; footer with ↑↓ / ↵ / esc hints. Index = the site's routes and key actions.
       Behavior: Opens on ⌘K/Ctrl+K and from a visible search button; filters as you type (fuzzy); arrow keys move, Enter runs/navigates, Esc closes. Needs a component.
@@ -296,7 +296,7 @@ items:
         Add a "Toast" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Toast" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A brief message in a corner confirming an action ("Saved", "Added to cart"), optionally with an Undo action.
       Structure: A [popover="manual"] or fixed live region in the bottom corner; toast = icon, message, optional action button, close ×. Slides/fades in.
       Behavior: Auto-dismiss after ~5s unless it has an action; timer pauses on hover/focus.
@@ -318,7 +318,7 @@ items:
         Add an "Announcement bar" at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Announcement bar" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A thin, dismissible strip above the header for a promotion, launch or notice, with a link.
       Structure: Full-width bar at the very top (before the header) on the accent/brand surface: short message + link + close button. Remember dismissal per announcement id in localStorage.
       Accessibility: Plain region (not an alert); close button labelled "Dismiss announcement".
@@ -341,7 +341,7 @@ items:
         Add a "Cookie banner" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Cookie banner" at the marker location on the page.
-      Tier: Basic — the preview is an inspiration, not a spec.
+      Tier: Basic — the preview image is an inspiration; the lines below are the spec.
       What it is: A bottom banner asking for cookie consent with Accept, Reject and Settings options.
       Structure: Fixed bottom bar (or bottom-corner card) with short text + privacy link and three buttons with equal prominence for Accept/Reject; Settings opens a dialog with category toggles. Store the choice; do not load non-essential scripts before consent.
       Accessibility: Not modal; reachable early in tab order; region with aria-label="Cookie consent".
@@ -362,7 +362,7 @@ items:
         Add a "Toast stack" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Toast stack" at the marker location on the page.
-      Tier: Advanced — the preview is an inspiration, not a spec.
+      Tier: Advanced — the preview image is an inspiration; the lines below are the spec.
       What it is: Several toasts stacked in a corner; older ones tuck behind the newest and fan out on hover.
       Structure: A toast region (list) in the corner; newest toast on top at full size, the next 2 offset and scaled down behind it, the rest hidden; on hover/focus the stack expands into a list. Max ~3 visible.
       Behavior: Each toast keeps its own dismiss timer (paused while the stack is expanded). Needs a small component/store for the queue.
@@ -384,7 +384,7 @@ items:
         Add a "Promo popup" at this marker location, adapted to the site's design system.
     prompt: |
       Add a "Promo popup" at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A visually rich popup with an image, a headline offer, an email field and a no-thanks link — newsletter or discount capture.
       Structure: Modal <dialog> with a split layout: image half and content half (eyebrow, big offer headline, one line, email + button, "No thanks" text button). Stacks with the image on top on mobile.
       Behavior: Shown once per visitor after a delay or scroll depth (or exit intent on desktop) — never immediately on load; dismissal remembered. Respect existing consent/marketing settings.
@@ -406,7 +406,7 @@ items:
         Add an "Onboarding spotlight" onboarding tour at this marker location, adapted to the site's design system.
     prompt: |
       Add an "Onboarding spotlight" onboarding tour at the marker location on the page.
-      Tier: Designed — the preview is an inspiration, not a spec.
+      Tier: Designed — the preview image is an inspiration; the lines below are the spec.
       What it is: A guided tour that dims the page, cuts a spotlight around one element and shows a tip card with step count and Next/Skip — first-run onboarding.
       Structure: Overlay with a "hole" around the target (box-shadow: 0 0 0 9999px scrim on a positioned highlight, or an SVG mask), a popover tip card anchored to the target with title, text, "2 of 4", Back/Next and Skip. Steps defined as a list of {selector, title, text}.
       Behavior: Next scrolls the next target into view and moves the spotlight; Esc/Skip ends; completion remembered. Needs a component.
