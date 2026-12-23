@@ -10,3 +10,4 @@ serve.mjs
 # Credentials — never commit real values
 config/.wix.yaml
 wix.config.json
+.aiditor/
