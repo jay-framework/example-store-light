@@ -21,7 +21,7 @@
     "fix-lockfile": "node scripts/fix-lockfile-registry.mjs"
   },
   "dependencies": {
-    "@jay-framework/aiditor": "^0.26.16",
+    "@jay-framework/aiditor": "^0.26.17",
     "@jay-framework/aiditor-borders": "^0.26.16",
     "@jay-framework/aiditor-galleries": "^0.26.16",
     "@jay-framework/aiditor-inputs": "^0.26.16",
